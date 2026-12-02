@@ -132,3 +132,11 @@
         >>Indexing nums1 with m and n values and assigning it directly to nums2. 
         >>Copy all elements from nums2 into the empty slots at the end of nums1.
         >>Sort the combined nums1 array in ascending order so all numbers are in correct sequence.   
+----------------------------------------------------------------------------------------------------
+
+# DAY 17
+    PROBLEM TITLE:RUNNING SUM OF 1D ARRAY
+    PROBLEM EXPLANATION:
+        >>Starting with index 0 adding the current element with previous element.
+        >>To obtain each value it should be added with all previous element and itself.
+        >>Find until the end and display the output.
